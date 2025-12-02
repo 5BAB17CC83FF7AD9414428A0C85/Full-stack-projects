@@ -1,0 +1,40 @@
+.header{
+    background-color: blue;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    border-radius: 2px;
+    align-items: center;
+    z-index: 1;
+    position: sticky;
+    top: 0;
+    
+}
+.a1{
+    text-decoration: none;
+    color: white;
+    list-style-type: none;
+}
+.b1{
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+}
+.d{
+   display: flex;
+   position: relative;
+}
+.b3{
+    border-radius: 1px;
+    color: blue;
+    background-color: white;
+}
+.item{
+    display: flex;
+    flex-direction: row;
+    overflow: scroll;
+}
+.lop{
+    display: flex;
+    flex-direction: row;
+}
